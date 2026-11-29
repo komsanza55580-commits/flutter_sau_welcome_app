@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'login_ui.dart'; // 
 
 class PasswordChangeUi extends StatelessWidget {
   const PasswordChangeUi({super.key});
@@ -48,7 +49,15 @@ class PasswordChangeUi extends StatelessWidget {
             ),
             // ปุ่มสีเข้ม ข้อความสีขาว
             ElevatedButton(
-              onPressed: () {},
+              onPressed: () {
+                // เปิดหน้า LoginUi และล้างหน้าก่อนหน้าทั้งหมด
+                // กดย้อนกลับแล้วจะไม่กลับมาหน้านี้อีก
+                Navigator.pushAndRemoveUntil(
+                  context,
+                  MaterialPageRoute(builder: (context) => const LoginUi()),
+                  (route) => false,
+                );
+              },
               style: ElevatedButton.styleFrom(
                 backgroundColor: const Color(0xFF1E232C),
                 fixedSize: Size(

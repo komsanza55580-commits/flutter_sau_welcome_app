@@ -25,7 +25,7 @@ class _FlutterSauWelcomeAppState extends State<FlutterSauWelcomeApp> {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home:  PasswordChangeUi(),
+      home:  HomeUi(),
       theme: ThemeData(
         //กำหนด font หลักเป็น Google Font ชื่อ Urbanist
         textTheme: GoogleFonts.urbanistTextTheme(
